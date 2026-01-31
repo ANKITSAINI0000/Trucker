@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF6200EE</color>
+    <color name="primary_dark">#FF3700B3</color>
+    <color name="primary_light">#FFBB86FC</color>
+    <color name="accent">#FF03DAC5</color>
+    <!-- Trucker Brand Colors -->
+    <color name="trucker_orange">#FF5722</color>
+    <color name="trucker_orange_dark">#E64A19</color>
+    <color name="trucker_orange_light">#FFCCBC</color>
+    <color name="trucker_blue">#2196F3</color>
+    <color name="trucker_blue_dark">#1976D2</color>
+    <color name="trucker_green">#4CAF50</color>
+    <color name="trucker_green_dark">#388E3C</color>
+    <color name="trucker_red">#F44336</color>
+    <color name="trucker_yellow">#FFC107</color>
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="background_secondary">#F5F5F5</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface">#FFFFFF</color>
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <!-- Status Colors -->
+    <color name="status_pending">#FFC107</color>
+    <color name="status_confirmed">#2196F3</color>
+    <color name="status_in_transit">#FF9800</color>
+    <color name="status_delivered">#4CAF50</color>
+    <color name="status_cancelled">#F44336</color>
+    <!-- Payment Status -->
+    <color name="payment_pending">#FF9800</color>
+    <color name="payment_paid">#4CAF50</color>
+    <color name="payment_failed">#F44336</color>
+    <!-- UI Elements -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#BDBDBD</color>
+    <color name="ripple">#1F000000</color>
+    <color name="shadow">#1A000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="scrim">#52000000</color>
+    <!-- Input Fields -->
+    <color name="input_background">#F5F5F5</color>
+    <color name="input_stroke">#E0E0E0</color>
+    <color name="input_stroke_focused">#FF5722</color>
+    <color name="input_error">#F44336</color>
+    <!-- Button Colors -->
+    <color name="button_primary">#FF5722</color>
+    <color name="button_primary_pressed">#E64A19</color>
+    <color name="button_secondary">#FFFFFF</color>
+    <color name="button_disabled">#BDBDBD</color>
+    <!-- Chat Colors -->
+    <color name="chat_user_bubble">#FF5722</color>
+    <color name="chat_bot_bubble">#F5F5F5</color>
+    <color name="chat_user_text">#FFFFFF</color>
+    <color name="chat_bot_text">#212121</color>
+    <!-- Role Colors -->
+    <color name="role_admin">#9C27B0</color>
+    <color name="role_vendor">#2196F3</color>
+    <color name="role_consumer">#4CAF50</color>
+    <!-- Rating Colors -->
+    <color name="rating_star">#FFC107</color>
+    <color name="rating_star_empty">#E0E0E0</color>
+    <!-- Misc -->
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="grey_medium">#9E9E9E</color>
+    <color name="grey_dark">#616161</color>
+</resources>

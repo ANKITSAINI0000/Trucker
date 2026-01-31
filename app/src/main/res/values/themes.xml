@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Trucker" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#FF5722</item>
+        <item name="colorPrimaryDark">#E64A19</item>
+        <item name="colorAccent">#FF5722</item>
+        <item name="android:statusBarColor">#FF5722</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+    <style name="Theme.Trucker.Splash" parent="Theme.Trucker">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+    <style name="Theme.Trucker.Fullscreen" parent="Theme.Trucker">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="Theme.Trucker.TransparentStatus" parent="Theme.Trucker">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>

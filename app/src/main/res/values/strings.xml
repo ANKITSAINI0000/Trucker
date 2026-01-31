@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Trucker</string>
+    <string name="app_tagline">Book Trucks Easily</string>
+    <string name="app_version">Version 1.0.0</string>
+    <!-- Common Actions -->
+    <string name="action_submit">Submit</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_update">Update</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_done">Done</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_share">Share</string>
+    <string name="action_call">Call</string>
+    <string name="action_logout">Logout</string>
+    <string name="action_yes">Yes</string>
+    <string name="action_no">No</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_view_details">View Details</string>
+    <!-- Authentication -->
+    <string name="auth_login">Login</string>
+    <string name="auth_register">Register</string>
+    <string name="auth_signup">Sign Up</string>
+    <string name="auth_signin">Sign In</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_reset_password">Reset Password</string>
+    <string name="auth_verify_otp">Verify OTP</string>
+    <string name="auth_resend_otp">Resend OTP</string>
+    <string name="auth_phone_number">Phone Number</string>
+    <string name="auth_enter_phone">Enter Phone Number</string>
+    <string name="auth_enter_otp">Enter OTP</string>
+    <string name="auth_otp_sent">OTP sent to %s</string>
+    <string name="auth_otp_resend_in">Resend OTP in %d seconds</string>
+    <string name="auth_welcome_back">Welcome Back!</string>
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_already_have_account">Already have an account?</string>
+    <string name="auth_dont_have_account">Don\'t have an account?</string>
+    <string name="auth_terms_agree">By signing up, you agree to our Terms &amp; Conditions</string>
+    <!-- Input Hints -->
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_phone">Phone Number (+91)</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_otp">Enter 6-digit OTP</string>
+    <string name="hint_address">Enter Address</string>
+    <string name="hint_city">City</string>
+    <string name="hint_state">State</string>
+    <string name="hint_pincode">Pincode</string>
+    <string name="hint_search">Search...</string>
+    <string name="hint_message">Type a message...</string>
+    <string name="hint_pickup_location">Pickup Location</string>
+    <string name="hint_drop_location">Drop Location</string>
+    <string name="hint_goods_type">Goods Type</string>
+    <string name="hint_weight">Weight (kg)</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_amount">Amount (₹)</string>
+    <!-- Role Selection -->
+    <string name="role_select_title">Select Your Role</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_vendor">Vendor</string>
+    <string name="role_consumer">Consumer</string>
+    <string name="role_admin_desc">Manage entire platform</string>
+    <string name="role_vendor_desc">List trucks &amp; accept bookings</string>
+    <string name="role_consumer_desc">Book trucks for transport</string>
+    <!-- Dashboard Titles -->
+    <string name="dashboard_admin">Admin Dashboard</string>
+    <string name="dashboard_vendor">Vendor Dashboard</string>
+    <string name="dashboard_consumer">Home</string>
+    <!-- Menu Items -->
+    <string name="menu_home">Home</string>
+    <string name="menu_bookings">Bookings</string>
+    <string name="menu_trucks">Trucks</string>
+    <string name="menu_bilty">Bilty</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_help">Help &amp; Support</string>
+    <string name="menu_about">About</string>
+    <string name="menu_notifications">Notifications</string>
+    <string name="menu_chat">Chat Support</string>
+    <!-- Truck Related -->
+    <string name="truck_add">Add Truck</string>
+    <string name="truck_edit">Edit Truck</string>
+    <string name="truck_my_trucks">My Trucks</string>
+    <string name="truck_available">Available Trucks</string>
+    <string name="truck_all">All Trucks</string>
+    <string name="truck_details">Truck Details</string>
+    <string name="truck_number">Truck Number</string>
+    <string name="truck_type">Truck Type</string>
+    <string name="truck_capacity">Capacity</string>
+    <string name="truck_price_per_km">Price per KM</string>
+    <string name="truck_driver_name">Driver Name</string>
+    <string name="truck_driver_phone">Driver Phone</string>
+    <string name="truck_status">Status</string>
+    <string name="truck_available_status">Available</string>
+    <string name="truck_busy_status">Busy</string>
+    <string name="truck_maintenance_status">Maintenance</string>
+    <!-- Truck Types -->
+    <string name="truck_type_mini">Mini Truck (1-2 Ton)</string>
+    <string name="truck_type_medium">Medium Truck (3-5 Ton)</string>
+    <string name="truck_type_large">Large Truck (8-10 Ton)</string>
+    <string name="truck_type_trailer">Trailer (15+ Ton)</string>
+    <!-- Booking Related -->
+    <string name="booking_new">New Booking</string>
+    <string name="booking_my">My Bookings</string>
+    <string name="booking_all">All Bookings</string>
+    <string name="booking_requests">Booking Requests</string>
+    <string name="booking_details">Booking Details</string>
+    <string name="booking_id">Booking ID</string>
+    <string name="booking_date">Booking Date</string>
+    <string name="booking_pickup">Pickup</string>
+    <string name="booking_drop">Drop</string>
+    <string name="booking_goods">Goods</string>
+    <string name="booking_weight">Weight</string>
+    <string name="booking_amount">Amount</string>
+    <string name="booking_status">Status</string>
+    <string name="booking_track">Track Booking</string>
+    <string name="booking_cancel">Cancel Booking</string>
+    <string name="booking_confirm">Confirm Booking</string>
+    <string name="booking_accept">Accept</string>
+    <string name="booking_reject">Reject</string>
+    <string name="booking_complete">Complete</string>
+    <!-- Booking Status -->
+    <string name="status_pending">Pending</string>
+    <string name="status_confirmed">Confirmed</string>
+    <string name="status_in_transit">In Transit</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="status_cancelled">Cancelled</string>
+    <!-- Payment Related -->
+    <string name="payment_title">Payment</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_online">Online</string>
+    <string name="payment_upi">UPI</string>
+    <string name="payment_card">Card</string>
+    <string name="payment_wallet">Wallet</string>
+    <string name="payment_status">Payment Status</string>
+    <string name="payment_pending">Payment Pending</string>
+    <string name="payment_paid">Paid</string>
+    <string name="payment_failed">Payment Failed</string>
+    <string name="payment_total">Total Amount</string>
+    <string name="payment_advance">Advance</string>
+    <string name="payment_balance">Balance</string>
+    <string name="payment_pay_now">Pay Now</string>
+    <!-- Bilty Related -->
+    <string name="bilty_generate">Generate Bilty</string>
+    <string name="bilty_history">Bilty History</string>
+    <string name="bilty_details">Bilty Details</string>
+    <string name="bilty_number">Bilty Number</string>
+    <string name="bilty_download">Download Bilty</string>
+    <string name="bilty_share">Share Bilty</string>
+    <string name="bilty_print">Print Bilty</string>
+    <string name="bilty_consigner">Consigner</string>
+    <string name="bilty_consignee">Consignee</string>
+    <!-- Profile Related -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_setup">Setup Profile</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_phone">Phone</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_address">Address</string>
+    <string name="profile_company">Company Name</string>
+    <string name="profile_gst">GST Number</string>
+    <!-- Admin Panel -->
+    <string name="admin_users">Users</string>
+    <string name="admin_vendors">Vendors</string>
+    <string name="admin_consumers">Consumers</string>
+    <string name="admin_total_trucks">Total Trucks</string>
+    <string name="admin_total_bookings">Total Bookings</string>
+    <string name="admin_total_revenue">Total Revenue</string>
+    <string name="admin_pending_approvals">Pending Approvals</string>
+    <!-- Vendor Panel -->
+    <string name="vendor_earnings">Earnings</string>
+    <string name="vendor_total_trips">Total Trips</string>
+    <string name="vendor_active_bookings">Active Bookings</string>
+    <string name="vendor_completed_trips">Completed Trips</string>
+    <!-- Consumer Panel -->
+    <string name="consumer_book_truck">Book a Truck</string>
+    <string name="consumer_recent_bookings">Recent Bookings</string>
+    <string name="consumer_search_trucks">Search Trucks</string>
+    <!-- Empty States -->
+    <string name="empty_trucks">No trucks found</string>
+    <string name="empty_bookings">No bookings yet</string>
+    <string name="empty_bilty">No bilty records</string>
+    <string name="empty_notifications">No notifications</string>
+    <string name="empty_search">No results found</string>
+    <string name="empty_chat">Start a conversation</string>
+    <!-- Error Messages -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection</string>
+    <string name="error_timeout">Request timed out</string>
+    <string name="error_server">Server error. Please try later.</string>
+    <string name="error_invalid_phone">Invalid phone number</string>
+    <string name="error_invalid_otp">Invalid OTP</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="error_empty_field">This field is required</string>
+    <string name="error_short_name">Name too short</string>
+    <string name="error_invalid_truck_number">Invalid truck number</string>
+    <string name="error_login_failed">Login failed</string>
+    <string name="error_registration_failed">Registration failed</string>
+    <string name="error_load_failed">Failed to load data</string>
+    <string name="error_save_failed">Failed to save data</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <!-- Success Messages -->
+    <string name="success_login">Login successful</string>
+    <string name="success_register">Registration successful</string>
+    <string name="success_otp_sent">OTP sent successfully</string>
+    <string name="success_otp_verified">OTP verified</string>
+    <string name="success_profile_updated">Profile updated</string>
+    <string name="success_truck_added">Truck added successfully</string>
+    <string name="success_truck_updated">Truck updated</string>
+    <string name="success_truck_deleted">Truck deleted</string>
+    <string name="success_booking_created">Booking created</string>
+    <string name="success_booking_confirmed">Booking confirmed</string>
+    <string name="success_booking_cancelled">Booking cancelled</string>
+    <string name="success_payment">Payment successful</string>
+    <string name="success_bilty_generated">Bilty generated</string>
+    <string name="success_saved">Saved successfully</string>
+    <string name="success_deleted">Deleted successfully</string>
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_logout">Are you sure you want to logout?</string>
+    <string name="confirm_delete">Are you sure you want to delete?</string>
+    <string name="confirm_cancel_booking">Are you sure you want to cancel this booking?</string>
+    <string name="confirm_exit">Are you sure you want to exit?</string>
+    <!-- Loading Messages -->
+    <string name="loading">Loading...</string>
+    <string name="loading_please_wait">Please wait...</string>
+    <string name="loading_trucks">Loading trucks...</string>
+    <string name="loading_bookings">Loading bookings...</string>
+    <string name="loading_profile">Loading profile...</string>
+    <string name="verifying">Verifying...</string>
+    <string name="sending_otp">Sending OTP...</string>
+    <string name="processing">Processing...</string>
+    <string name="saving">Saving...</string>
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Book Trucks Easily</string>
+    <string name="onboarding_desc_1">Find and book trucks for your transport needs in just a few taps</string>
+    <string name="onboarding_title_2">Track in Real-time</string>
+    <string name="onboarding_desc_2">Track your shipment in real-time and stay updated</string>
+    <string name="onboarding_title_3">Secure Payments</string>
+    <string name="onboarding_desc_3">Multiple payment options with secure transactions</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <!-- Chat -->
+    <string name="chat_title">Chat Support</string>
+    <string name="chat_typing">Typing...</string>
+    <string name="chat_online">Online</string>
+    <string name="chat_offline">Offline</string>
+    <!-- Miscellaneous -->
+    <string name="rupee_symbol">₹</string>
+    <string name="per_km">/km</string>
+    <string name="ton">Ton</string>
+    <string name="kg">kg</string>
+    <string name="km">km</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="no_data">No data available</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="under_development">Under Development</string>
+    <string name="copyright">© 2024 Trucker. All rights reserved.</string>
+</resources>

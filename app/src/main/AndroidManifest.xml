@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:name=".TruckerApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Trucker"
+        tools:targetApi="31">
+        <!-- Splash Screen -->
+        <activity
+            android:name=".activities.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Trucker.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- Auth Activities -->
+        <activity android:name=".activities.auth.WelcomeActivity" android:exported="false" />
+        <activity android:name=".activities.auth.LoginActivity" android:exported="false" />
+        <activity android:name=".activities.auth.RegisterActivity" android:exported="false" />
+        <activity android:name=".activities.auth.OTPVerificationActivity" android:exported="false" />
+        <activity android:name=".activities.auth.RoleSelectionActivity" android:exported="false" />
+        <activity android:name=".activities.auth.ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".activities.auth.ProfileSetupActivity" android:exported="false" />
+        <!-- Admin Activities -->
+        <activity android:name=".activities.admin.AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".activities.admin.TruckListActivity" android:exported="false" />
+        <activity android:name=".activities.admin.VendorListActivity" android:exported="false" />
+        <activity android:name=".activities.admin.BookingListActivity" android:exported="false" />
+        <activity android:name=".activities.admin.BiltyListActivity" android:exported="false" />
+        <!-- Vendor Activities -->
+        <activity android:name=".activities.vendor.VendorDashboardActivity" android:exported="false" />
+        <activity android:name=".activities.vendor.AddTruckActivity" android:exported="false" />
+        <activity android:name=".activities.vendor.MyTrucksActivity" android:exported="false" />
+        <activity android:name=".activities.vendor.BookingRequestsActivity" android:exported="false" />
+        <activity android:name=".activities.vendor.BiltyGeneratorActivity" android:exported="false" />
+        <activity android:name=".activities.vendor.BiltyHistoryActivity" android:exported="false" />
+        <!-- Consumer Activities -->
+        <activity android:name=".activities.consumer.ConsumerHomeActivity" android:exported="false" />
+        <activity android:name=".activities.consumer.TruckSearchActivity" android:exported="false" />
+        <activity android:name=".activities.consumer.TruckDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.consumer.BookingActivity" android:exported="false" />
+        <activity android:name=".activities.consumer.MyBookingsActivity" android:exported="false" />
+        <activity android:name=".activities.consumer.PaymentActivity" android:exported="false" />
+        <!-- Chat Activity -->
+        <activity android:name=".activities.ChatActivity" android:exported="false" />
+        <!-- Firebase Messaging Service -->
+        <service
+            android:name=".services.TruckerFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <!-- File Provider for Camera -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>
